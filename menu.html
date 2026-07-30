@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | The Bungalow Cafe - Coffee, Pizza, Pasta & More in Surat</title>
+  <meta name="description" content="Explore The Bungalow Cafe's full menu — premium coffees, handcrafted milkshakes, gourmet pizzas, famous Pink Sauce Pasta, snacks, and tempting desserts in Vesu, Surat." />
+  <meta name="keywords" content="The Bungalow Cafe menu, pink sauce pasta Surat, best coffee Surat, milkshakes Surat, pizza Surat cafe" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+  <style>
+    .menu-list { display: flex; flex-direction: column; gap: 0; }
+    .menu-list-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 1.1rem 0;
+      border-bottom: 1px solid var(--color-cream-dark);
+      gap: 1rem;
+    }
+    .menu-list-item:last-child { border-bottom: none; }
+    .menu-item-name {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      color: var(--color-dark-brown);
+      margin-bottom: 0.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .menu-item-desc {
+      font-size: 0.82rem;
+      color: var(--color-text-light);
+    }
+    .menu-item-price {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      color: var(--color-primary);
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .menu-category {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      padding: var(--spacing-lg);
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-cream-dark);
+    }
+    .menu-category-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--color-cream-dark);
+    }
+    .menu-category-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--color-cream-dark), var(--color-accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+    .menu-category-header h2 {
+      font-size: 1.4rem;
+    }
+    .menu-categories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+    .veg-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .veg-dot.veg { background: var(--color-green); }
+    .veg-dot.nonveg { background: #C0392B; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">☕ The Bungalow Cafe</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="#" class="btn btn-primary nav-cta" data-action="reserve">Reserve Table</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container" style="position: relative;">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span> Menu</div>
+      <h1>Our Menu</h1>
+      <p>Handcrafted with love · Priced ₹200–₹400 pp</p>
+    </div>
+  </div>
+
+  <!-- FEATURED ITEMS -->
+  <section aria-labelledby="featured-title" style="background: var(--color-cream-dark);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label animate">Chef's Picks</span>
+        <h2 class="section-title animate delay-1" id="featured-title">Must-Try Highlights</h2>
+        <div class="divider animate delay-2"></div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.25rem;">
+        <div class="menu-card animate delay-1">
+          <div class="menu-card-img-wrapper">
+            <img src="images/pasta.png" alt="Pink Sauce Pasta" class="menu-card-img" loading="lazy" />
+            <span class="menu-card-badge">⭐ Signature</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Pink Sauce Pasta</h3>
+            <p>Our legendary blush cream pasta that keeps guests coming back.</p>
+            <span class="menu-card-price">₹249</span>
+          </div>
+        </div>
+        <div class="menu-card animate delay-2">
+          <div class="menu-card-img-wrapper">
+            <img src="images/milkshakes.png" alt="Milkshakes" class="menu-card-img" loading="lazy" />
+            <span class="menu-card-badge">🥤 Popular</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Signature Milkshake</h3>
+            <p>Thick, indulgent shakes in 10+ flavours made fresh daily.</p>
+            <span class="menu-card-price">₹199</span>
+          </div>
+        </div>
+        <div class="menu-card animate delay-3">
+          <div class="menu-card-img-wrapper">
+            <img src="images/nachos.png" alt="Loaded Nachos" class="menu-card-img" loading="lazy" />
+            <span class="menu-card-badge">🌮 Fan Fave</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Loaded Nachos</h3>
+            <p>Crispy nachos topped with cheese sauce, jalapeños, and guac.</p>
+            <span class="menu-card-price">₹229</span>
+          </div>
+        </div>
+        <div class="menu-card animate delay-4">
+          <div class="menu-card-img-wrapper">
+            <img src="images/cheesecake.png" alt="Cheesecake" class="menu-card-img" loading="lazy" />
+            <span class="menu-card-badge">🍰 Dessert Star</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Berry Cheesecake</h3>
+            <p>Velvety smooth cheesecake with a fresh berry compote.</p>
+            <span class="menu-card-price">₹219</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL MENU -->
+  <section aria-labelledby="full-menu-title" style="background: var(--color-cream);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label animate">Browse All</span>
+        <h2 class="section-title animate delay-1" id="full-menu-title">Full Menu</h2>
+        <div class="divider animate delay-2"></div>
+        <p class="section-desc animate delay-3">Every item is freshly prepared. Prices subject to applicable taxes.</p>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="menu-tabs" role="tablist">
+        <button class="menu-tab active" data-tab="coffee" role="tab" aria-selected="true">☕ Coffee</button>
+        <button class="menu-tab" data-tab="milkshakes" role="tab">🥤 Milkshakes</button>
+        <button class="menu-tab" data-tab="pizza" role="tab">🍕 Pizza</button>
+        <button class="menu-tab" data-tab="pasta" role="tab">🍝 Pasta</button>
+        <button class="menu-tab" data-tab="snacks" role="tab">🌮 Snacks</button>
+        <button class="menu-tab" data-tab="desserts" role="tab">🍰 Desserts</button>
+      </div>
+
+      <!-- Coffee -->
+      <div class="menu-section active" id="coffee" role="tabpanel">
+        <div class="menu-categories-grid">
+          <div class="menu-category animate">
+            <div class="menu-category-header">
+              <div class="menu-category-icon">☕</div>
+              <div>
+                <h2>Hot Coffee</h2>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Expertly brewed, warmly served</p>
+              </div>
+            </div>
+            <div class="menu-list">
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Cappuccino</div><div class="menu-item-desc">Espresso with creamy steamed milk foam, double shot available</div></div><span class="menu-item-price">₹149</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Café Latte</div><div class="menu-item-desc">Silky smooth espresso blended with fresh steamed milk</div></div><span class="menu-item-price">₹159</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Americano</div><div class="menu-item-desc">Bold double espresso diluted with hot water</div></div><span class="menu-item-price">₹129</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Mocha</div><div class="menu-item-desc">Chocolate meets espresso — rich, indulgent, irresistible</div></div><span class="menu-item-price">₹169</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Flat White</div><div class="menu-item-desc">Concentrated espresso with velvety microfoam milk</div></div><span class="menu-item-price">₹169</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Hazelnut Latte</div><div class="menu-item-desc">Latte enriched with our house hazelnut syrup</div></div><span class="menu-item-price">₹189</span></div>
+            </div>
+          </div>
+          <div class="menu-category animate delay-2">
+            <div class="menu-category-header">
+              <div class="menu-category-icon">🧊</div>
+              <div>
+                <h2>Cold Coffee</h2>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Chilled to perfection</p>
+              </div>
+            </div>
+            <div class="menu-list">
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Cold Brew</div><div class="menu-item-desc">12-hour steeped cold brew — smooth, bold, refreshing</div></div><span class="menu-item-price">₹179</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Iced Cappuccino</div><div class="menu-item-desc">Your favourite cappuccino over ice</div></div><span class="menu-item-price">₹169</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Iced Mocha</div><div class="menu-item-desc">Chocolate espresso with ice — summer in a cup</div></div><span class="menu-item-price">₹189</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Vietnamese Coffee</div><div class="menu-item-desc">Strong drip coffee with condensed milk over ice</div></div><span class="menu-item-price">₹179</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Coffee Frappe</div><div class="menu-item-desc">Blended coffee, milk and ice topped with whipped cream</div></div><span class="menu-item-price">₹199</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Dalgona Coffee</div><div class="menu-item-desc">Whipped coffee foam over iced milk</div></div><span class="menu-item-price">₹169</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Milkshakes -->
+      <div class="menu-section" id="milkshakes" role="tabpanel">
+        <div class="menu-category animate" style="max-width: 700px; margin: 0 auto;">
+          <div class="menu-category-header">
+            <div class="menu-category-icon">🥤</div>
+            <div>
+              <h2>Signature Milkshakes</h2>
+              <p style="font-size: 0.8rem; color: var(--color-text-light);">Thick · Creamy · Irresistible</p>
+            </div>
+          </div>
+          <div class="menu-list">
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Classic Chocolate</div><div class="menu-item-desc">Premium dark chocolate blended with creamy vanilla ice cream</div></div><span class="menu-item-price">₹199</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Strawberry Dream</div><div class="menu-item-desc">Fresh strawberries blended with ice cream and milk</div></div><span class="menu-item-price">₹199</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Vanilla Cloud</div><div class="menu-item-desc">Classic vanilla — silky smooth and perfectly sweet</div></div><span class="menu-item-price">₹179</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Oreo Blast</div><div class="menu-item-desc">Crushed Oreos blended into creamy vanilla goodness</div></div><span class="menu-item-price">₹219</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Mango Tango</div><div class="menu-item-desc">Alphonso mangoes with ice cream — seasonal special</div></div><span class="menu-item-price">₹219</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Caramel Swirl</div><div class="menu-item-desc">Rich caramel sauce layered through a creamy vanilla shake</div></div><span class="menu-item-price">₹229</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Peanut Butter Crunch</div><div class="menu-item-desc">Peanut butter × chocolate — the ultimate comfort shake</div></div><span class="menu-item-price">₹239</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Butterscotch Bliss</div><div class="menu-item-desc">Golden butterscotch with crunchy praline crumbles</div></div><span class="menu-item-price">₹219</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza -->
+      <div class="menu-section" id="pizza" role="tabpanel">
+        <div class="menu-categories-grid">
+          <div class="menu-category animate">
+            <div class="menu-category-header">
+              <div class="menu-category-icon">🍕</div>
+              <div>
+                <h2>Vegetarian Pizza</h2>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Classic thin crust & pan options</p>
+              </div>
+            </div>
+            <div class="menu-list">
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Margherita Classic</div><div class="menu-item-desc">San Marzano tomato, fresh mozzarella, basil</div></div><span class="menu-item-price">₹269</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Farmhouse Supreme</div><div class="menu-item-desc">Capsicum, mushroom, olives, corn, onion, rich tomato base</div></div><span class="menu-item-price">₹329</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Paneer Tikka Pizza</div><div class="menu-item-desc">Indian flavours on a pizza — spiced paneer with tandoor sauce</div></div><span class="menu-item-price">₹349</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>BBQ Veggie</div><div class="menu-item-desc">Sweet BBQ base with caramelised onions, peppers, corn</div></div><span class="menu-item-price">₹319</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Cheese Burst</div><div class="menu-item-desc">Legendary cheese-stuffed crust with triple cheese topping</div></div><span class="menu-item-price">₹369</span></div>
+            </div>
+          </div>
+          <div class="menu-category animate delay-2">
+            <div class="menu-category-header">
+              <div class="menu-category-icon">🍕</div>
+              <div>
+                <h2>Non-Veg Pizza</h2>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Loaded with premium proteins</p>
+              </div>
+            </div>
+            <div class="menu-list">
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot nonveg"></span>Chicken BBQ</div><div class="menu-item-desc">Smoky BBQ chicken with caramelised onions & peppers</div></div><span class="menu-item-price">₹379</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot nonveg"></span>Peri Peri Chicken</div><div class="menu-item-desc">Spicy peri peri glazed chicken with bell peppers</div></div><span class="menu-item-price">₹389</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot nonveg"></span>Keema Mia</div><div class="menu-item-desc">Spiced minced meat, onions, and melted cheese</div></div><span class="menu-item-price">₹399</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pasta -->
+      <div class="menu-section" id="pasta" role="tabpanel">
+        <div class="menu-category animate" style="max-width: 700px; margin: 0 auto;">
+          <div class="menu-category-header">
+            <div class="menu-category-icon">🍝</div>
+            <div>
+              <h2>Pasta Collection</h2>
+              <p style="font-size: 0.8rem; color: var(--color-text-light);">Al dente perfection every time</p>
+            </div>
+          </div>
+          <div class="menu-list">
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Pink Sauce Pasta ⭐</div><div class="menu-item-desc">Our signature blush cream sauce — the most loved dish at The Bungalow. A must-try!</div></div><span class="menu-item-price">₹249</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Classic Arrabbiata</div><div class="menu-item-desc">Spicy San Marzano tomato sauce with garlic and fresh chilli</div></div><span class="menu-item-price">₹229</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Alfredo Cream Pasta</div><div class="menu-item-desc">Rich parmesan cream sauce, butter, and fresh herbs</div></div><span class="menu-item-price">₹249</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Pesto Primavera</div><div class="menu-item-desc">Homemade basil pesto with seasonal grilled vegetables</div></div><span class="menu-item-price">₹259</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot nonveg"></span>Chicken Alfredo</div><div class="menu-item-desc">Grilled chicken breast in rich parmesan cream sauce</div></div><span class="menu-item-price">₹299</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot nonveg"></span>Chicken Arrabbiata</div><div class="menu-item-desc">Spicy tomato sauce with tender grilled chicken pieces</div></div><span class="menu-item-price">₹289</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot nonveg"></span>BBQ Chicken Pasta</div><div class="menu-item-desc">Smoky BBQ sauce, chicken, and roasted peppers</div></div><span class="menu-item-price">₹309</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Snacks -->
+      <div class="menu-section" id="snacks" role="tabpanel">
+        <div class="menu-categories-grid">
+          <div class="menu-category animate">
+            <div class="menu-category-header">
+              <div class="menu-category-icon">🌮</div>
+              <div>
+                <h2>Snacks & Bites</h2>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Perfect with your coffee</p>
+              </div>
+            </div>
+            <div class="menu-list">
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Loaded Nachos</div><div class="menu-item-desc">Cheese sauce, jalapeños, guacamole, sour cream</div></div><span class="menu-item-price">₹229</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Garlic Bread</div><div class="menu-item-desc">Toasted sourdough with garlic butter and herbs</div></div><span class="menu-item-price">₹149</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Garlic Bread with Cheese</div><div class="menu-item-desc">Extra cheese melted on our classic garlic bread</div></div><span class="menu-item-price">₹179</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Stuffed Pita</div><div class="menu-item-desc">Warm pita with hummus, veggies, and tahini drizzle</div></div><span class="menu-item-price">₹199</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Bruschetta Trio</div><div class="menu-item-desc">Three flavoured bruschettas on crostini toasts</div></div><span class="menu-item-price">₹189</span></div>
+            </div>
+          </div>
+          <div class="menu-category animate delay-2">
+            <div class="menu-category-header">
+              <div class="menu-category-icon">🥗</div>
+              <div>
+                <h2>Salads & Soups</h2>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Light and nourishing</p>
+              </div>
+            </div>
+            <div class="menu-list">
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Caesar Salad</div><div class="menu-item-desc">Romaine, parmesan, croutons, classic Caesar dressing</div></div><span class="menu-item-price">₹219</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Tomato Basil Soup</div><div class="menu-item-desc">Roasted tomato and fresh basil cream soup</div></div><span class="menu-item-price">₹169</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Mixed Garden Salad</div><div class="menu-item-desc">Fresh seasonal vegetables with balsamic glaze</div></div><span class="menu-item-price">₹199</span></div>
+              <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot nonveg"></span>Chicken Caesar</div><div class="menu-item-desc">Grilled chicken on classic Caesar — hearty and fresh</div></div><span class="menu-item-price">₹259</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-section" id="desserts" role="tabpanel">
+        <div class="menu-category animate" style="max-width: 700px; margin: 0 auto;">
+          <div class="menu-category-header">
+            <div class="menu-category-icon">🍰</div>
+            <div>
+              <h2>Desserts</h2>
+              <p style="font-size: 0.8rem; color: var(--color-text-light);">End on a sweet note</p>
+            </div>
+          </div>
+          <div class="menu-list">
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Berry Cheesecake ⭐</div><div class="menu-item-desc">Velvety baked cheesecake with fresh strawberry and blueberry compote</div></div><span class="menu-item-price">₹219</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Warm Brownie</div><div class="menu-item-desc">Fudgy dark chocolate brownie served warm with vanilla ice cream</div></div><span class="menu-item-price">₹199</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Tiramisu</div><div class="menu-item-desc">Classic Italian tiramisu with espresso-soaked ladyfingers</div></div><span class="menu-item-price">₹239</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Waffle Sundae</div><div class="menu-item-desc">Crispy Belgian waffle with ice cream, chocolate sauce, and nuts</div></div><span class="menu-item-price">₹229</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Crème Brûlée</div><div class="menu-item-desc">French custard with caramelised sugar crust — delicate and divine</div></div><span class="menu-item-price">₹249</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Nutella Calzone</div><div class="menu-item-desc">Warm pizza dough pocket filled with Nutella and hazelnuts</div></div><span class="menu-item-price">₹219</span></div>
+            <div class="menu-list-item"><div><div class="menu-item-name"><span class="veg-dot veg"></span>Gulab Jamun Trio</div><div class="menu-item-desc">Classic Indian dessert with a modern presentation</div></div><span class="menu-item-price">₹149</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 2.5rem; text-align: center; color: var(--color-text-light); font-size: 0.85rem;">
+        <p>🌿 = Vegetarian &nbsp; 🔴 = Non-Vegetarian &nbsp; All prices are exclusive of taxes. Menu and prices subject to change.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" aria-labelledby="menu-cta-title">
+    <div class="container">
+      <h2 id="menu-cta-title">Ready to Taste the Difference?</h2>
+      <p>Visit us or reserve your table online — we can't wait to serve you.</p>
+      <div class="cta-buttons">
+        <a href="tel:+919727421004" class="btn btn-gold">📞 Order Now</a>
+        <a href="#" class="btn btn-secondary" data-action="reserve">📅 Reserve Table</a>
+        <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-secondary">📍 Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">☕ The Bungalow Cafe</div>
+          <p>A cozy haven in Vesu, Surat where coffee meets comfort.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Menu</h4><ul><li><a href="#coffee" onclick="document.querySelector('[data-tab=coffee]').click()">Coffee</a></li><li><a href="#milkshakes" onclick="document.querySelector('[data-tab=milkshakes]').click()">Milkshakes</a></li><li><a href="#pizza" onclick="document.querySelector('[data-tab=pizza]').click()">Pizza</a></li><li><a href="#pasta" onclick="document.querySelector('[data-tab=pasta]').click()">Pasta</a></li><li><a href="#snacks" onclick="document.querySelector('[data-tab=snacks]').click()">Snacks</a></li><li><a href="#desserts" onclick="document.querySelector('[data-tab=desserts]').click()">Desserts</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul class="footer-contact"><li><span>📍</span>Third Floor, Aagam Vivianna, C-302, Vesu, Surat 395007</li><li><span>📞</span><a href="tel:+919727421004" style="color:inherit">09727421004</a></li><li><span>🕐</span>Open till 12:00 AM</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 The Bungalow Cafe. All rights reserved.</p>
+        <p style="color: rgba(255,255,255,0.4);">Crafted with ☕ in Surat</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+    <div class="modal" style="position: relative;">
+      <button class="modal-close-btn" id="reserveModalClose">✕</button>
+      <div class="modal-header"><span class="section-label" style="display:block">The Bungalow Cafe</span><h2 id="reserveModalTitle">Reserve a Table</h2><p>We'll confirm your booking shortly.</p></div>
+      <form class="reserve-form" id="reserveForm" novalidate>
+        <div class="form-group"><label for="res-name">Your Name *</label><input type="text" id="res-name" name="name" placeholder="John Doe" required /></div>
+        <div class="form-group"><label for="res-phone">Phone Number *</label><input type="tel" id="res-phone" name="phone" placeholder="+91 9876543210" required /></div>
+        <div class="form-group"><label for="res-date">Date *</label><input type="date" id="res-date" name="date" required /></div>
+        <div class="form-group"><label for="res-time">Time *</label><input type="time" id="res-time" name="time" required /></div>
+        <div class="form-group"><label for="res-guests">Guests</label><select id="res-guests" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+        <div class="form-group"><label for="res-seating">Seating</label><select id="res-seating" name="seating"><option value="indoor">Indoor (AC)</option><option value="rooftop">Rooftop</option><option value="any">No Preference</option></select></div>
+        <div class="form-group full"><button type="submit" class="btn btn-primary" style="width:100%; justify-content:center">Confirm Reservation</button></div>
+      </form>
+    </div>
+  </div>
+  <div class="lightbox" id="lightbox"><button class="lightbox-close">✕</button><img src="" alt="" /></div>
+  <script src="script.js"></script>
+</body>
+</html>

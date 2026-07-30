@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | The Bungalow Cafe - Vesu, Surat</title>
+  <meta name="description" content="Explore the beautiful gallery of The Bungalow Cafe — stunning cafe interiors, rooftop seating, food photography, and memorable moments in Vesu, Surat." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+  <style>
+    .gallery-masonry {
+      columns: 3;
+      column-gap: 14px;
+    }
+    .gallery-masonry-item {
+      break-inside: avoid;
+      margin-bottom: 14px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+    }
+    .gallery-masonry-item img {
+      width: 100%;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+    .gallery-masonry-item:hover img { transform: scale(1.06); }
+    .gallery-masonry-item-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(26,15,8,0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: var(--transition-normal);
+    }
+    .gallery-masonry-item:hover .gallery-masonry-item-overlay { opacity: 1; }
+    .gallery-masonry-item-overlay span { color: white; font-size: 2rem; }
+    .gallery-filter-tabs {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: var(--spacing-xl);
+    }
+    .gallery-filter-tab {
+      padding: 0.5rem 1.2rem;
+      border-radius: var(--radius-full);
+      border: 2px solid var(--color-cream-dark);
+      background: transparent;
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition-fast);
+    }
+    .gallery-filter-tab.active,
+    .gallery-filter-tab:hover {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: var(--color-white);
+    }
+    @media (max-width: 768px) {
+      .gallery-masonry { columns: 2; }
+    }
+    @media (max-width: 480px) {
+      .gallery-masonry { columns: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">☕ The Bungalow Cafe</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="#" class="btn btn-primary nav-cta" data-action="reserve">Reserve Table</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container" style="position: relative;">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span> Gallery</div>
+      <h1>Our Gallery</h1>
+      <p>A visual journey through The Bungalow Cafe</p>
+    </div>
+  </div>
+
+  <!-- GALLERY SECTION -->
+  <section aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label animate">Beyond Words</span>
+        <h2 class="section-title animate delay-1" id="gallery-title">Moments We've Captured</h2>
+        <div class="divider animate delay-2"></div>
+        <p class="section-desc animate delay-3">Click any photo to view it in full screen. Tag us on Instagram for a chance to be featured!</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="gallery-filter-tabs">
+        <button class="gallery-filter-tab active" data-filter="all">✨ All</button>
+        <button class="gallery-filter-tab" data-filter="ambience">🏠 Ambience</button>
+        <button class="gallery-filter-tab" data-filter="food">🍕 Food</button>
+        <button class="gallery-filter-tab" data-filter="drinks">☕ Drinks</button>
+        <button class="gallery-filter-tab" data-filter="rooftop">🌆 Rooftop</button>
+      </div>
+
+      <!-- Masonry Gallery -->
+      <div class="gallery-masonry animate" id="galleryGrid">
+
+        <!-- Ambience Images -->
+        <div class="gallery-masonry-item" data-cat="ambience">
+          <img src="images/hero.png" alt="Bungalow Cafe cozy indoor seating" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+        <!-- Food Images -->
+        <div class="gallery-masonry-item" data-cat="food">
+          <img src="images/pasta.png" alt="Pink Sauce Pasta - Bungalow Cafe signature dish" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+        <!-- Rooftop -->
+        <div class="gallery-masonry-item" data-cat="rooftop">
+          <img src="images/rooftop.png" alt="Rooftop seating with city views at The Bungalow Cafe" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="gallery-masonry-item" data-cat="drinks">
+          <img src="images/cappuccino.png" alt="Artisan cappuccino at The Bungalow Cafe" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+        <!-- Food -->
+        <div class="gallery-masonry-item" data-cat="food">
+          <img src="images/pizza.png" alt="Gourmet pizza at The Bungalow Cafe" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="gallery-masonry-item" data-cat="drinks">
+          <img src="images/milkshakes.png" alt="Signature milkshakes at The Bungalow Cafe" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+        <!-- Food -->
+        <div class="gallery-masonry-item" data-cat="food">
+          <img src="images/nachos.png" alt="Loaded Nachos at The Bungalow Cafe" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+        <!-- Ambience -->
+        <div class="gallery-masonry-item" data-cat="ambience">
+          <img src="images/interior2.png" alt="The Bungalow Cafe warm interior ambience" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="gallery-masonry-item" data-cat="food">
+          <img src="images/cheesecake.png" alt="Berry Cheesecake at The Bungalow Cafe" loading="lazy" />
+          <div class="gallery-masonry-item-overlay"><span>🔍</span></div>
+        </div>
+
+      </div>
+
+      <!-- Instagram CTA -->
+      <div style="text-align: center; margin-top: 3rem; padding: 2.5rem; background: var(--color-white); border-radius: var(--radius-xl); box-shadow: var(--shadow-card);" class="animate">
+        <div style="font-size: 2.5rem; margin-bottom: 0.75rem;">📸</div>
+        <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Share Your Bungalow Moment</h3>
+        <p style="color: var(--color-text-light); margin-bottom: 1.5rem;">Tag us <strong>@thebungalowcafe</strong> on Instagram and be part of our story! Your beautiful memories may just appear on our page.</p>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" class="btn btn-primary">📸 Follow on Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" aria-labelledby="gallery-cta-title">
+    <div class="container">
+      <h2 id="gallery-cta-title">Create Your Own Beautiful Memory Here</h2>
+      <p>Reserve your table and experience The Bungalow Cafe firsthand.</p>
+      <div class="cta-buttons">
+        <a href="tel:+919727421004" class="btn btn-gold">📞 Call Now</a>
+        <a href="#" class="btn btn-secondary" data-action="reserve">📅 Reserve Table</a>
+        <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-secondary">📍 Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">☕ The Bungalow Cafe</div>
+          <p>A cozy haven in Vesu, Surat where coffee meets comfort.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Explore</h4><ul><li><a href="menu.html">Our Menu</a></li><li><a href="about.html#rooftop">Rooftop Seating</a></li><li><a href="about.html#indoor">Indoor Lounge</a></li><li><a href="gallery.html">Photo Gallery</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul class="footer-contact"><li><span>📍</span>Third Floor, Aagam Vivianna, C-302, Vesu, Surat 395007</li><li><span>📞</span><a href="tel:+919727421004" style="color:inherit">09727421004</a></li><li><span>🕐</span>Open till 12:00 AM</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 The Bungalow Cafe. All rights reserved.</p>
+        <p style="color: rgba(255,255,255,0.4);">Crafted with ☕ in Surat</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+    <div class="modal" style="position: relative;">
+      <button class="modal-close-btn" id="reserveModalClose">✕</button>
+      <div class="modal-header"><span class="section-label" style="display:block">The Bungalow Cafe</span><h2 id="reserveModalTitle">Reserve a Table</h2><p>We'll confirm your booking shortly.</p></div>
+      <form class="reserve-form" id="reserveForm" novalidate>
+        <div class="form-group"><label for="res-name">Your Name *</label><input type="text" id="res-name" name="name" placeholder="John Doe" required /></div>
+        <div class="form-group"><label for="res-phone">Phone Number *</label><input type="tel" id="res-phone" name="phone" required /></div>
+        <div class="form-group"><label for="res-date">Date *</label><input type="date" id="res-date" name="date" required /></div>
+        <div class="form-group"><label for="res-time">Time *</label><input type="time" id="res-time" name="time" required /></div>
+        <div class="form-group"><label for="res-guests">Guests</label><select id="res-guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+        <div class="form-group"><label for="res-seating">Seating</label><select id="res-seating"><option value="indoor">Indoor (AC)</option><option value="rooftop">Rooftop</option><option value="any">No Preference</option></select></div>
+        <div class="form-group full"><button type="submit" class="btn btn-primary" style="width:100%; justify-content:center">Confirm Reservation</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox"><button class="lightbox-close">✕</button><img src="" alt="" /></div>
+
+  <script src="script.js"></script>
+  <script>
+    // Gallery filter
+    const filterTabs = document.querySelectorAll('.gallery-filter-tab');
+    const galleryItems = document.querySelectorAll('.gallery-masonry-item');
+
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        filterTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.dataset.cat === filter) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Make gallery items trigger lightbox
+    galleryItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        const lb = document.getElementById('lightbox');
+        const lbImg = lb.querySelector('img');
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        lb.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+  </script>
+</body>
+</html>

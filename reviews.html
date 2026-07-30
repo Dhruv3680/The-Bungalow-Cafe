@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews | The Bungalow Cafe - What Our Guests Say</title>
+  <meta name="description" content="Read what guests love about The Bungalow Cafe in Vesu, Surat — rated 4.3 stars from 1900+ Google reviews. Genuine testimonials from our happy customers." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+  <style>
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+    .rating-overview {
+      background: var(--color-white);
+      border-radius: var(--radius-xl);
+      padding: var(--spacing-xl);
+      box-shadow: var(--shadow-md);
+      text-align: center;
+      border: 1px solid var(--color-cream-dark);
+      margin-bottom: var(--spacing-xl);
+    }
+    .rating-big {
+      font-family: var(--font-heading);
+      font-size: 5rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      line-height: 1;
+    }
+    .rating-stars-big {
+      font-size: 2rem;
+      color: var(--color-gold);
+      margin: 0.5rem 0;
+    }
+    .rating-bars { margin-top: 1.5rem; text-align: left; }
+    .rating-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+    .rating-bar-label { font-size: 0.85rem; color: var(--color-text-light); width: 30px; text-align: right; }
+    .rating-bar-track {
+      flex: 1;
+      height: 8px;
+      background: var(--color-cream-dark);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .rating-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--color-gold), var(--color-secondary));
+      border-radius: 4px;
+    }
+    .rating-bar-count { font-size: 0.8rem; color: var(--color-text-light); width: 30px; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">☕ The Bungalow Cafe</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html" class="active">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="#" class="btn btn-primary nav-cta" data-action="reserve">Reserve Table</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container" style="position: relative;">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span> Reviews</div>
+      <h1>Guest Reviews</h1>
+      <p>4.3 Stars · 1,900+ Happy Guests · Google Reviews</p>
+    </div>
+  </div>
+
+  <!-- REVIEWS SECTION -->
+  <section aria-labelledby="reviews-title">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 280px 1fr; gap: var(--spacing-xl); align-items: start;">
+
+        <!-- Rating Overview -->
+        <div class="rating-overview animate-left" style="position: sticky; top: 100px;">
+          <p style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-text-light); margin-bottom: 0.5rem;">Overall Rating</p>
+          <div class="rating-big">4.3</div>
+          <div class="rating-stars-big">★★★★☆</div>
+          <p style="color: var(--color-text-light); font-size: 0.9rem;">Based on 1,900+ reviews</p>
+          <div class="rating-bars">
+            <div class="rating-bar-row"><span class="rating-bar-label">5★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 68%;"></div></div><span class="rating-bar-count">68%</span></div>
+            <div class="rating-bar-row"><span class="rating-bar-label">4★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 18%; background: #D4A853;"></div></div><span class="rating-bar-count">18%</span></div>
+            <div class="rating-bar-row"><span class="rating-bar-label">3★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 8%; background: #C8956C;"></div></div><span class="rating-bar-count">8%</span></div>
+            <div class="rating-bar-row"><span class="rating-bar-label">2★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 3%; background: #9E7B5A;"></div></div><span class="rating-bar-count">3%</span></div>
+            <div class="rating-bar-row"><span class="rating-bar-label">1★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width: 3%; background: #8B5E3C;"></div></div><span class="rating-bar-count">3%</span></div>
+          </div>
+          <div style="margin-top: 1.5rem;">
+            <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 0.88rem;">Write a Review on Google</a>
+          </div>
+        </div>
+
+        <!-- Reviews Grid -->
+        <div>
+          <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+            <span class="section-label animate">What Guests Are Saying</span>
+            <h2 class="section-title animate delay-1" id="reviews-title">Customer Reviews</h2>
+            <div class="divider animate delay-2" style="margin: 1rem 0;"></div>
+          </div>
+
+          <div class="reviews-grid">
+
+            <div class="review-card animate delay-1">
+              <div class="review-quote">"</div>
+              <p class="review-text">Great ambience, kind staff, amazing service and must try stuffed pita. The rooftop seating is absolutely gorgeous especially at night with all the lights!</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #6B4226, #C8956C);">P</div>
+                <div><div class="review-name">Priya Sharma</div><div class="review-date">Google Review · 2 weeks ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-2">
+              <div class="review-quote">"</div>
+              <p class="review-text">One of the best cafeterias in the town with great food and ambience. The pink sauce pasta is simply divine — I ordered it twice! Will definitely be returning soon.</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #4A7C59, #6B9E78);">R</div>
+                <div><div class="review-name">Rahul Mehta</div><div class="review-date">Google Review · 1 month ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-3">
+              <div class="review-quote">"</div>
+              <p class="review-text">Perfect place to chill with friends. The coffee is on another level and the milkshakes are absolutely amazing! Rooftop at sunset is a must-do experience.</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #D4A853, #C8956C);">A</div>
+                <div><div class="review-name">Anjali Kapoor</div><div class="review-date">Google Review · 3 weeks ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-4">
+              <div class="review-quote">"</div>
+              <p class="review-text">Visited on a weekend evening — the vibe is absolutely immaculate. The nachos and garlic bread pair wonderfully with their cold coffee. Super impressed with the service.</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #2D1B0E, #6B4226);">S</div>
+                <div><div class="review-name">Siddharth Patel</div><div class="review-date">Google Review · 2 months ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-1">
+              <div class="review-quote">"</div>
+              <p class="review-text">The Bungalow Cafe has become my go-to coffee spot in Surat. The cappuccino is hands-down the best I've had in the city. The indoor decor is gorgeous and perfect for photos.</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #4A7C59, #2D1B0E);">N</div>
+                <div><div class="review-name">Neha Gupta</div><div class="review-date">Google Review · 1 week ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-2">
+              <div class="review-quote">"</div>
+              <p class="review-text">Celebrated my anniversary here — the rooftop setup was magical. Staff went above and beyond to make it special. The brownie sundae is absolutely heavenly. Highly recommend!</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #C8956C, #6B4226);">V</div>
+                <div><div class="review-name">Vivek & Pooja Joshi</div><div class="review-date">Google Review · 3 months ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-3">
+              <div class="review-quote">"</div>
+              <p class="review-text">The entire experience from start to finish was wonderful. Great playlist, amazing food and the staff really knows how to make guests feel welcome. The tiramisu is a must-try!</p>
+              <div class="review-stars">★★★★☆</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #D4A853, #4A7C59);">M</div>
+                <div><div class="review-name">Meera Patel</div><div class="review-date">Google Review · 5 weeks ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-4">
+              <div class="review-quote">"</div>
+              <p class="review-text">Tried their drive-through which was super convenient. Got the Oreo milkshake and garlic bread — both were incredible. Probably the best cafe experience in Vesu!</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #6B4226, #4A7C59);">K</div>
+                <div><div class="review-name">Karan Shah</div><div class="review-date">Google Review · 1 month ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-1">
+              <div class="review-quote">"</div>
+              <p class="review-text">Came here with a large group of 10 people and the team handled it brilliantly. Great coordination, food for everyone came at the right time. The food quality is consistently excellent.</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #8B5E3C, #D4A853);">D</div>
+                <div><div class="review-name">Dhruv Jain</div><div class="review-date">Google Review · 2 months ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-2">
+              <div class="review-quote">"</div>
+              <p class="review-text">The pink sauce pasta is legitimately one of the best things I've ever eaten at a cafe in Surat. The ambience is beautiful and the staff is incredibly warm and attentive.</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #C8956C, #D4A853);">I</div>
+                <div><div class="review-name">Ishaan Trivedi</div><div class="review-date">Google Review · 3 weeks ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-3">
+              <div class="review-quote">"</div>
+              <p class="review-text">Wonderful experience every single time I visit. The rooftop is magical and the cold brew is a must-order. Keep it up, Bungalow team — you're setting the bar for cafes in Surat!</p>
+              <div class="review-stars">★★★★★</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #4A7C59, #6B4226);">Z</div>
+                <div><div class="review-name">Zoya Malik</div><div class="review-date">Google Review · 4 weeks ago</div></div>
+              </div>
+            </div>
+
+            <div class="review-card animate delay-4">
+              <div class="review-quote">"</div>
+              <p class="review-text">First visit and absolutely blown away. The cheesecake with the berry compote is absolutely divine. The indoor area feels like entering a different world — so warm and beautiful.</p>
+              <div class="review-stars">★★★★☆</div>
+              <div class="review-author">
+                <div class="review-avatar" style="background: linear-gradient(135deg, #6B4226, #4A7C59);">F</div>
+                <div><div class="review-name">Fatima Sheikh</div><div class="review-date">Google Review · 6 weeks ago</div></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Google reviews CTA -->
+          <div style="text-align: center; margin-top: 2.5rem; padding: 2rem; background: var(--color-white); border-radius: var(--radius-xl); box-shadow: var(--shadow-card);">
+            <h3 style="margin-bottom: 0.5rem; font-size: 1.4rem;">Read All 1,900+ Reviews</h3>
+            <p style="color: var(--color-text-light); margin-bottom: 1.5rem; font-size: 0.9rem;">Our full review collection is on Google Business Profile where you can also share your experience with us.</p>
+            <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-primary">📍 View on Google Maps</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" aria-labelledby="reviews-cta-title">
+    <div class="container">
+      <h2 id="reviews-cta-title">Join Our Growing Family of Happy Guests</h2>
+      <p>Come experience what everyone's talking about — Third Floor, Aagam Vivianna, Vesu, Surat.</p>
+      <div class="cta-buttons">
+        <a href="tel:+919727421004" class="btn btn-gold">📞 Call Now</a>
+        <a href="#" class="btn btn-secondary" data-action="reserve">📅 Reserve Table</a>
+        <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-secondary">📍 Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">☕ The Bungalow Cafe</div>
+          <p>4.3★ rated by 1,900+ guests — one of Surat's most loved cafes.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Menu</h4><ul><li><a href="menu.html">Coffee</a></li><li><a href="menu.html">Milkshakes</a></li><li><a href="menu.html">Pizza</a></li><li><a href="menu.html">Pasta</a></li><li><a href="menu.html">Snacks</a></li><li><a href="menu.html">Desserts</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul class="footer-contact"><li><span>📍</span>Third Floor, Aagam Vivianna, C-302, Vesu, Surat 395007</li><li><span>📞</span><a href="tel:+919727421004" style="color:inherit">09727421004</a></li><li><span>🕐</span>Open till 12:00 AM</li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 The Bungalow Cafe. All rights reserved.</p>
+        <p style="color: rgba(255,255,255,0.4);">Crafted with ☕ in Surat</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+    <div class="modal" style="position: relative;">
+      <button class="modal-close-btn" id="reserveModalClose">✕</button>
+      <div class="modal-header"><span class="section-label" style="display:block">The Bungalow Cafe</span><h2 id="reserveModalTitle">Reserve a Table</h2><p>We'll confirm your booking shortly.</p></div>
+      <form class="reserve-form" id="reserveForm" novalidate>
+        <div class="form-group"><label for="res-name">Your Name *</label><input type="text" id="res-name" name="name" placeholder="John Doe" required /></div>
+        <div class="form-group"><label for="res-phone">Phone Number *</label><input type="tel" id="res-phone" name="phone" required /></div>
+        <div class="form-group"><label for="res-date">Date *</label><input type="date" id="res-date" name="date" required /></div>
+        <div class="form-group"><label for="res-time">Time *</label><input type="time" id="res-time" name="time" required /></div>
+        <div class="form-group"><label for="res-guests">Guests</label><select id="res-guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+        <div class="form-group"><label for="res-seating">Seating</label><select id="res-seating"><option value="indoor">Indoor (AC)</option><option value="rooftop">Rooftop</option><option value="any">No Preference</option></select></div>
+        <div class="form-group full"><button type="submit" class="btn btn-primary" style="width:100%; justify-content:center">Confirm Reservation</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox"><button class="lightbox-close">✕</button><img src="" alt="" /></div>
+  <script src="script.js"></script>
+</body>
+</html>

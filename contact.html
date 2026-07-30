@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | The Bungalow Cafe - Vesu, Surat</title>
+  <meta name="description"
+    content="Get in touch with The Bungalow Cafe in Vesu, Surat. Find our address, phone number, Google Maps location, and reserve your table today. Open till 12 AM." />
+  <meta name="keywords"
+    content="The Bungalow Cafe contact, cafe address Surat, cafe phone number Surat, Bungalow Cafe location Vesu" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+  <style>
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--color-cream-dark);
+    }
+
+    .hours-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .hours-table td {
+      padding: 0.65rem 0;
+      font-size: 0.9rem;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      color: var(--color-green);
+      font-weight: 500;
+    }
+
+    .hours-table tr.today td {
+      color: var(--color-primary);
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">☕ The Bungalow Cafe</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="#" class="btn btn-primary nav-cta" data-action="reserve">Reserve Table</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container" style="position: relative;">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span> Contact</div>
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you</p>
+    </div>
+  </div>
+
+  <!-- QUICK ACTION BUTTONS -->
+  <section style="background: var(--color-cream-dark); padding: var(--spacing-lg) 0;" aria-label="Quick Actions">
+    <div class="container">
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="tel:+919727421004" class="btn btn-primary" id="callNowBtn">📞 Call Now</a>
+        <a href="#" class="btn btn-outline" data-action="reserve" id="reserveBtn">📅 Reserve Table</a>
+        <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-outline"
+          id="directionsBtn">📍 Get Directions</a>
+        <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-outline"
+          id="googleProfileBtn">⭐ Google Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTACT SECTION -->
+  <section aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div>
+          <span class="section-label animate">Find Us</span>
+          <h2 class="section-title animate delay-1" id="contact-title" style="margin-bottom: 1.5rem;">Get In Touch</h2>
+          <div class="divider animate delay-2" style="margin: 0 0 2rem;"></div>
+
+          <div class="contact-info-item animate delay-1">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-info-label">Address</div>
+              <div class="contact-info-value">Third Floor, Aagam Vivianna, C-302,<br />opp. Florencce Apt, Vesu,
+                Surat,<br />Gujarat 395007</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item animate delay-2">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="contact-info-label">Phone</div>
+              <div class="contact-info-value">
+                <a href="tel:+919727421004" style="color: var(--color-primary);">09727421004</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-info-item animate delay-3">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <div class="contact-info-label">Opening Hours</div>
+              <div class="contact-info-value">Open Every Day · Closes at 12:00 AM</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item animate delay-4">
+            <div class="contact-icon">🚗</div>
+            <div>
+              <div class="contact-info-label">Services</div>
+              <div class="contact-info-value">Dine-In · Drive-Through · No-Contact Delivery</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item animate delay-5">
+            <div class="contact-icon">⭐</div>
+            <div>
+              <div class="contact-info-label">Rating</div>
+              <div class="contact-info-value">4.3 Stars · 1,900+ Google Reviews</div>
+            </div>
+          </div>
+
+          <!-- Hours table -->
+          <div
+            style="background: var(--color-white); border-radius: var(--radius-lg); padding: 1.5rem; box-shadow: var(--shadow-sm); margin-top: 1.5rem;"
+            class="animate">
+            <h3
+              style="font-size: 1.1rem; margin-bottom: 1rem; padding-bottom: 0.75rem; border-bottom: 2px solid var(--color-cream-dark);">
+              Opening Hours</h3>
+            <table class="hours-table">
+              <tr>
+                <td>Monday</td>
+                <td>Open till 12:00 AM</td>
+              </tr>
+              <tr>
+                <td>Tuesday</td>
+                <td>Open till 12:00 AM</td>
+              </tr>
+              <tr>
+                <td>Wednesday</td>
+                <td>Open till 12:00 AM</td>
+              </tr>
+              <tr>
+                <td>Thursday</td>
+                <td>Open till 12:00 AM</td>
+              </tr>
+              <tr>
+                <td>Friday</td>
+                <td>Open till 12:00 AM</td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>Open till 12:00 AM</td>
+              </tr>
+              <tr>
+                <td>Sunday</td>
+                <td>Open till 12:00 AM</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- Map and Google Profile -->
+        <div>
+          <!-- Google Map Embed -->
+          <div class="contact-map-wrapper animate-right" style="height: 420px; margin-bottom: 1.5rem;">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1699.7455769940657!2d72.77465306834983!3d21.137900872153168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04dd7273bbbb3%3A0x42f50bf7306fcd58!2sThe%20Bungalow%20Cafe!5e0!3m2!1sen!2sin!4v1773404619828!5m2!1sen!2sin"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="The Bungalow Cafe location on Google Maps"
+              aria-label="Google Maps showing The Bungalow Cafe location in Vesu, Surat">
+            </iframe>
+          </div>
+
+          <!-- Google Business Profile Card -->
+          <div
+            style="background: var(--color-white); border-radius: var(--radius-lg); padding: 1.5rem; box-shadow: var(--shadow-card); border: 1px solid var(--color-cream-dark);"
+            class="animate-right">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem;">
+              <div
+                style="width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0;">
+                ☕</div>
+              <div>
+                <h3 style="font-size: 1.1rem; margin-bottom: 0.15rem;">The Bungalow Cafe</h3>
+                <div style="display: flex; align-items: center; gap: 0.4rem;">
+                  <span style="color: var(--color-gold); font-size: 0.9rem;">★★★★☆</span>
+                  <span style="font-size: 0.82rem; color: var(--color-text-light);">4.3 (1,900+ reviews)</span>
+                </div>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+              <span class="tag tag-green">✓ Dine-In</span>
+              <span class="tag tag-green">✓ Drive-Through</span>
+              <span class="tag tag-green">✓ Delivery</span>
+              <span class="tag tag-gold">🌈 LGBTQ+ Friendly</span>
+            </div>
+            <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-primary"
+              style="width: 100%; justify-content: center; margin-bottom: 0.75rem;">📍 View Google Business Profile</a>
+            <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-outline"
+              style="width: 100%; justify-content: center;">⭐ Write a Review</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE TABLE INLINE SECTION -->
+  <section style="background: var(--color-cream-dark);" aria-labelledby="reserve-section-title">
+    <div class="container">
+      <div style="max-width: 680px; margin: 0 auto;">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <span class="section-label animate">Book Ahead</span>
+          <h2 class="section-title animate delay-1" id="reserve-section-title">Reserve Your Table</h2>
+          <div class="divider animate delay-2"></div>
+          <p class="section-desc animate delay-3">Fill in the form below and our team will confirm your reservation via
+            call or WhatsApp.</p>
+        </div>
+        <div
+          style="background: var(--color-white); border-radius: var(--radius-xl); padding: var(--spacing-xl); box-shadow: var(--shadow-md);"
+          class="animate">
+          <form class="reserve-form" id="contactReserveForm" novalidate>
+            <div class="form-group">
+              <label for="cres-name">Your Name *</label>
+              <input type="text" id="cres-name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="cres-phone">Phone Number *</label>
+              <input type="tel" id="cres-phone" name="phone" placeholder="+91 9876543210" required />
+            </div>
+            <div class="form-group">
+              <label for="cres-date">Date *</label>
+              <input type="date" id="cres-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="cres-time">Time *</label>
+              <input type="time" id="cres-time" name="time" required />
+            </div>
+            <div class="form-group">
+              <label for="cres-guests">No. of Guests *</label>
+              <select id="cres-guests" name="guests">
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6+">6+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cres-seating">Seating Preference</label>
+              <select id="cres-seating" name="seating">
+                <option value="indoor">Indoor (AC)</option>
+                <option value="rooftop">Rooftop</option>
+                <option value="any">No Preference</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="cres-note">Special Requests</label>
+              <textarea id="cres-note" name="note" rows="3"
+                placeholder="Any dietary requirements, special occasion, etc."></textarea>
+            </div>
+            <div class="form-group full">
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;"
+                id="contactResSubmit">📅 Confirm Reservation</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" aria-labelledby="contact-cta-title">
+    <div class="container">
+      <h2 id="contact-cta-title">The Bungalow Cafe Awaits You</h2>
+      <p>Third Floor, Aagam Vivianna, Vesu, Surat · Open Every Day Till 12 AM</p>
+      <div class="cta-buttons">
+        <a href="tel:+919727421004" class="btn btn-gold">📞 Call: 09727421004</a>
+        <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-secondary">📍
+          Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">☕ The Bungalow Cafe</div>
+          <p>A cozy haven in Vesu, Surat where coffee meets comfort and every moment becomes a beautiful memory.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+            <a href="#" class="social-btn" aria-label="Facebook">📘</a>
+            <a href="tel:+919727421004" class="social-btn" aria-label="Call Us">📞</a>
+            <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" class="social-btn"
+              aria-label="Google Maps">🗺️</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="menu.html">Coffee</a></li>
+            <li><a href="menu.html">Milkshakes</a></li>
+            <li><a href="menu.html">Pizza</a></li>
+            <li><a href="menu.html">Pasta</a></li>
+            <li><a href="menu.html">Snacks</a></li>
+            <li><a href="menu.html">Desserts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><span>📍</span>Third Floor, Aagam Vivianna, C-302, opp. Florencce Apt, Vesu, Surat 395007</li>
+            <li><span>📞</span><a href="tel:+919727421004" style="color:inherit">09727421004</a></li>
+            <li><span>🕐</span>Open till 12:00 AM daily</li>
+            <li><span>⭐</span>4.3 Stars · 1900+ Reviews</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 The Bungalow Cafe. All rights reserved.</p>
+        <p style="color: rgba(255,255,255,0.4);">Crafted with ☕ in Surat</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reserve Modal -->
+  <div class="modal-overlay" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+    <div class="modal" style="position: relative;">
+      <button class="modal-close-btn" id="reserveModalClose">✕</button>
+      <div class="modal-header"><span class="section-label" style="display:block">The Bungalow Cafe</span>
+        <h2 id="reserveModalTitle">Reserve a Table</h2>
+        <p>We'll confirm your booking shortly.</p>
+      </div>
+      <form class="reserve-form" id="reserveForm" novalidate>
+        <div class="form-group"><label for="res-name">Your Name *</label><input type="text" id="res-name" name="name"
+            placeholder="John Doe" required /></div>
+        <div class="form-group"><label for="res-phone">Phone Number *</label><input type="tel" id="res-phone"
+            name="phone" required /></div>
+        <div class="form-group"><label for="res-date">Date *</label><input type="date" id="res-date" name="date"
+            required /></div>
+        <div class="form-group"><label for="res-time">Time *</label><input type="time" id="res-time" name="time"
+            required /></div>
+        <div class="form-group"><label for="res-guests">Guests</label><select id="res-guests">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6+</option>
+          </select></div>
+        <div class="form-group"><label for="res-seating">Seating</label><select id="res-seating">
+            <option value="indoor">Indoor (AC)</option>
+            <option value="rooftop">Rooftop</option>
+            <option value="any">No Preference</option>
+          </select></div>
+        <div class="form-group full"><button type="submit" class="btn btn-primary"
+            style="width:100%; justify-content:center">Confirm Reservation</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox"><button class="lightbox-close">✕</button><img src="" alt="" /></div>
+
+  <script src="script.js"></script>
+  <script>
+    // Contact page reserve form
+    const contactResForm = document.getElementById('contactReserveForm');
+    if (contactResForm) {
+      contactResForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = document.getElementById('contactResSubmit');
+        btn.textContent = '✓ Reservation Request Sent!';
+        btn.style.background = 'var(--color-green)';
+        setTimeout(() => {
+          btn.textContent = '📅 Confirm Reservation';
+          btn.style.background = '';
+          contactResForm.reset();
+        }, 3000);
+      });
+    }
+
+    // Highlight today's hours
+    const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    const today = days[new Date().getDay()];
+    document.querySelectorAll('.hours-table tr').forEach(row => {
+      if (row.cells[0] && row.cells[0].textContent === today) {
+        row.classList.add('today');
+      }
+    });
+  </script>
+</body>
+
+</html>

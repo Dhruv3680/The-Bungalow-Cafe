@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Bungalow Cafe | Best Cafe in Vesu, Surat</title>
+  <meta name="description"
+    content="The Bungalow Cafe is a premium, cozy cafe in Vesu, Surat. Enjoy coffee, pasta, pizza, milkshakes, and more in our beautiful indoor & rooftop seating. Open till 12 AM." />
+  <meta name="keywords"
+    content="cafe in Vesu Surat, best cafe in Surat, coffee shop in Surat, rooftop cafe in Surat, The Bungalow Cafe, restaurant Surat" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Bungalow Cafe | Where Coffee Meets Comfort" />
+  <meta property="og:description"
+    content="Premium cafe in Vesu, Surat. Amazing coffee, pasta, pizza & rooftop seating. Open till 12 AM. Rated 4.3★ from 1900+ reviews." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/hero.png" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "The Bungalow Cafe",
+    "alternateName": "ધ બંગલો કેફે",
+    "description": "A cozy and stylish cafe in Vesu, Surat known for amazing coffee, pasta, pizza, and breathtaking rooftop seating.",
+    "url": "https://thebungalowcafe.in",
+    "telephone": "+919727421004",
+    "priceRange": "₹₹",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.3",
+      "reviewCount": "1900"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Third Floor, Aagam Vivianna, C-302, opp. Florencce Apt",
+      "addressLocality": "Vesu, Surat",
+      "addressRegion": "Gujarat",
+      "postalCode": "395007",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "21.1458",
+      "longitude": "72.7676"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "closes": "00:00"
+    },
+    "servesCuisine": ["Coffee", "Italian", "Cafe"],
+    "hasMap": "https://maps.app.goo.gl/xQohiggJBbgPRvnv8"
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="The Bungalow Cafe">
+        <span class="logo-main">☕ The Bungalow Cafe</span>
+      </a>
+      <div class="nav-links" id="navLinks" role="menubar">
+        <a href="index.html" class="active" role="menuitem">Home</a>
+        <a href="about.html" role="menuitem">About</a>
+        <a href="menu.html" role="menuitem">Menu</a>
+        <a href="gallery.html" role="menuitem">Gallery</a>
+        <a href="reviews.html" role="menuitem">Reviews</a>
+        <a href="contact.html" role="menuitem">Contact</a>
+        <a href="#" class="btn btn-primary nav-cta" data-action="reserve" role="menuitem">Reserve Table</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-bg" style="background-image: url('images/hero.png');"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-label">Welcome to</span>
+        <h1 class="hero-title">The Bungalow<br><span>Cafe</span></h1>
+        <p class="hero-tagline">"Where Coffee Meets Comfort"</p>
+        <p class="hero-gujarati" style="display:none"></p>
+        <p class="hero-desc">A cozy sanctuary in the heart of Vesu, Surat — where every sip tells a story and every bite
+          is a memory. Your perfect hangout awaits.</p>
+        <div class="hero-buttons">
+          <a href="menu.html" class="btn btn-primary">🍕 View Menu</a>
+          <a href="#" class="btn btn-secondary" data-action="reserve">Reserve a Table</a>
+          <a href="contact.html" class="btn btn-secondary">📍 Contact Us</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="value" data-target="4.3" data-suffix="/5">4.3/5</span>
+            <span class="label">⭐ Rating</span>
+          </div>
+          <div class="hero-stat">
+            <span class="value" data-target="1900" data-suffix="+">1900+</span>
+            <span class="label">Happy Reviews</span>
+          </div>
+          <div class="hero-stat">
+            <span class="value" data-target="200" data-suffix="–₹400">₹200–₹400</span>
+            <span class="label">Per Person</span>
+          </div>
+          <div class="hero-stat">
+            <span class="value">12 AM</span>
+            <span class="label">Open Until</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">Scroll</div>
+  </section>
+
+  <!-- ==================== HIGHLIGHTS / FEATURES ==================== -->
+  <section class="highlights" aria-labelledby="highlights-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label animate">What Makes Us Special</span>
+        <h2 class="section-title animate delay-1" id="highlights-title">An Experience Like No Other</h2>
+        <div class="divider animate delay-2"></div>
+        <p class="section-desc animate delay-3">From rooftop views to cozy indoor seating — The Bungalow Cafe curates
+          moments you'll keep coming back for.</p>
+      </div>
+      <div class="highlights-grid">
+        <div class="highlight-card animate delay-1">
+          <div class="highlight-icon">🌿</div>
+          <h3>Rooftop Seating</h3>
+          <p>Enjoy breathtaking open-air views under the stars with ambient lighting and a refreshing breeze.</p>
+        </div>
+        <div class="highlight-card animate delay-2">
+          <div class="highlight-icon">❄️</div>
+          <h3>Indoor AC Seating</h3>
+          <p>Relax in our stylishly designed air-conditioned interiors, perfect for any weather.</p>
+        </div>
+        <div class="highlight-card animate delay-3">
+          <div class="highlight-icon">☕</div>
+          <h3>Premium Coffee</h3>
+          <p>Expertly crafted cappuccinos, lattes, and cold brews to kick-start your day or wind down your evening.</p>
+        </div>
+        <div class="highlight-card animate delay-4">
+          <div class="highlight-icon">🍕</div>
+          <h3>Gourmet Food</h3>
+          <p>Pink Sauce Pasta, wood-fired pizzas, loaded nachos, and desserts crafted with passion.</p>
+        </div>
+        <div class="highlight-card animate delay-5">
+          <div class="highlight-icon">🚗</div>
+          <h3>Drive-Through</h3>
+          <p>Grab your favourite coffee and bites on the go — our convenient drive-through is always ready.</p>
+        </div>
+        <div class="highlight-card animate delay-5">
+          <div class="highlight-icon">🌈</div>
+          <h3>LGBTQ+ Friendly</h3>
+          <p>A warm and welcoming space for everyone — because great coffee is for everyone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT SNIPPET ==================== -->
+  <section class="about-section" style="background: var(--color-white);" aria-labelledby="about-snippet-title">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-stack animate-left">
+          <img src="images/hero.png" alt="The Bungalow Cafe interior" class="about-img-main" loading="lazy" />
+          <img src="images/cappuccino.png" alt="Artisan cappuccino" class="about-img-accent" loading="lazy" />
+          <div class="about-badge">
+            <span class="badge-value">4.3★</span>
+            <span class="badge-label">Google Rating</span>
+          </div>
+        </div>
+        <div class="animate-right">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title" id="about-snippet-title">A Cafe Born from Passion</h2>
+          <div class="divider" style="margin: 1rem 0;"></div>
+          <p style="color: var(--color-text-light); margin-bottom: 1rem;">Nestled on the third floor of Aagam Vivianna,
+            Vesu, The Bungalow Cafe is more than a place to eat — it's a destination. Born from a love of great food,
+            beautiful spaces, and genuine hospitality, we've created a haven where every guest feels at home.</p>
+          <p style="color: var(--color-text-light); margin-bottom: 1.5rem;">From our sunlit indoor lounge to our
+            enchanting rooftop terrace with city views, every corner tells a story. Our menu is a curated journey
+            through flavours — from signature Pink Sauce Pasta to handcrafted milkshakes and artisan coffees.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="about-feature-icon">🌆</span>
+              <div>
+                <h4>Rooftop Views</h4>
+                <p>City views with string lights at dusk</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🏡</span>
+              <div>
+                <h4>Cozy Ambience</h4>
+                <p>Warm, Instagram-worthy interiors</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">👨‍🍳</span>
+              <div>
+                <h4>Chef's Kitchen</h4>
+                <p>Fresh ingredients every day</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <span class="about-feature-icon">🎶</span>
+              <div>
+                <h4>Curated Vibes</h4>
+                <p>Handpicked music for every mood</p>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="about.html" class="btn btn-primary">Our Full Story</a>
+            <a href="menu.html" class="btn btn-outline">Explore Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== POPULAR MENU ITEMS ==================== -->
+  <section aria-labelledby="popular-title" style="background: var(--color-cream);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label animate">Our Specialities</span>
+        <h2 class="section-title animate delay-1" id="popular-title">Menu Favourites</h2>
+        <div class="divider animate delay-2"></div>
+        <p class="section-desc animate delay-3">Our most loved dishes, crafted to perfection and adored by guests time
+          and again.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card animate delay-1">
+          <div class="menu-card-img-wrapper">
+            <img src="images/pasta.png" alt="Pink Sauce Pasta" class="menu-card-img" loading="lazy" />
+            <span class="menu-card-badge">⭐ Must Try</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Pink Sauce Pasta</h3>
+            <p>Creamy blush sauce with fresh herbs and parmesan — our most-loved signature dish.</p>
+            <span class="menu-card-price">₹249 onwards</span>
+          </div>
+        </div>
+        <div class="menu-card animate delay-2">
+          <div class="menu-card-img-wrapper">
+            <img src="images/milkshakes.png" alt="Signature Milkshakes" class="menu-card-img" loading="lazy" />
+            <span class="menu-card-badge">🥤 Popular</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Signature Milkshakes</h3>
+            <p>Thick, creamy shakes in 10+ flavours — from classic chocolate to seasonal specials.</p>
+            <span class="menu-card-price">₹199 onwards</span>
+          </div>
+        </div>
+        <div class="menu-card animate delay-3">
+          <div class="menu-card-img-wrapper">
+            <img src="images/cappuccino.png" alt="Artisan Cappuccino" class="menu-card-img" loading="lazy" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Artisan Cappuccino</h3>
+            <p>Hand-crafted latte art in every cup — the perfect start to your morning or evening.</p>
+            <span class="menu-card-price">₹149 onwards</span>
+          </div>
+        </div>
+        <div class="menu-card animate delay-4">
+          <div class="menu-card-img-wrapper">
+            <img src="images/pizza.png" alt="Gourmet Pizza" class="menu-card-img" loading="lazy" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Gourmet Pizza</h3>
+            <p>Thin-crust or classic — loaded with fresh toppings and premium mozzarella.</p>
+            <span class="menu-card-price">₹299 onwards</span>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <a href="menu.html" class="btn btn-primary">View Full Menu →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REVIEWS SNIPPET ==================== -->
+  <section style="background: var(--color-cream-dark);" aria-labelledby="reviews-snippet-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label animate">What Our Guests Say</span>
+        <h2 class="section-title animate delay-1" id="reviews-snippet-title">Loved by Thousands</h2>
+        <div class="divider animate delay-2"></div>
+        <p class="section-desc animate delay-3">
+          <span class="rating-badge">⭐ 4.3</span>&nbsp; From over 1,900 Google reviews
+        </p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem;">
+        <div class="review-card animate delay-1">
+          <div class="review-quote">"</div>
+          <p class="review-text">Great ambience, kind staff, amazing service and must try stuffed pita. The rooftop
+            seating is absolutely gorgeous at night!</p>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-author">
+            <div class="review-avatar" style="background: linear-gradient(135deg, #6B4226, #C8956C);">P</div>
+            <div>
+              <div class="review-name">Priya S.</div>
+              <div class="review-date">Google Review · 2 weeks ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card animate delay-2">
+          <div class="review-quote">"</div>
+          <p class="review-text">One of the best cafeterias in the town with great food and ambience. The pink sauce
+            pasta is simply divine!</p>
+          <div class="review-stars">★★★★★</div>
+          <div class="review-author">
+            <div class="review-avatar" style="background: linear-gradient(135deg, #4A7C59, #6B9E78);">R</div>
+            <div>
+              <div class="review-name">Rahul M.</div>
+              <div class="review-date">Google Review · 1 month ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card animate delay-3">
+          <div class="review-quote">"</div>
+          <p class="review-text">Perfect place to chill with friends. The coffee is on another level and the milkshakes
+            are absolutely amazing!</p>
+          <div class="review-stars">★★★★☆</div>
+          <div class="review-author">
+            <div class="review-avatar" style="background: linear-gradient(135deg, #D4A853, #C8956C);">A</div>
+            <div>
+              <div class="review-name">Anjali K.</div>
+              <div class="review-date">Google Review · 3 weeks ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <a href="reviews.html" class="btn btn-outline">Read All Reviews →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA BAND ==================== -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title">Ready for a Perfect Cafe Experience?</h2>
+      <p>Reserve your table now and let us make your visit unforgettable.</p>
+      <div class="cta-buttons">
+        <a href="tel:+919727421004" class="btn btn-gold">📞 Call Now</a>
+        <a href="#" class="btn btn-secondary" data-action="reserve">📅 Reserve Table</a>
+        <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" rel="noopener" class="btn btn-secondary">📍
+          Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">☕ The Bungalow Cafe</div>
+          <p>A cozy haven in Vesu, Surat where coffee meets comfort and every moment becomes a beautiful memory.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+            <a href="#" class="social-btn" aria-label="Facebook">📘</a>
+            <a href="tel:+919727421004" class="social-btn" aria-label="Call Us">📞</a>
+            <a href="https://maps.app.goo.gl/xQohiggJBbgPRvnv8" target="_blank" class="social-btn"
+              aria-label="Google Maps">🗺️</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="menu.html#coffee">Coffee</a></li>
+            <li><a href="menu.html#milkshakes">Milkshakes</a></li>
+            <li><a href="menu.html#pizza">Pizza</a></li>
+            <li><a href="menu.html#pasta">Pasta</a></li>
+            <li><a href="menu.html#snacks">Snacks</a></li>
+            <li><a href="menu.html#desserts">Desserts</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><span>📍</span> Third Floor, Aagam Vivianna, C-302, opp. Florencce Apt, Vesu, Surat, Gujarat 395007</li>
+            <li><span>📞</span> <a href="tel:+919727421004" style="color: inherit;">09727421004</a></li>
+            <li><span>🕐</span> Open till 12:00 AM</li>
+            <li><span>⭐</span> 4.3 Stars · 1900+ Reviews</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 The Bungalow Cafe. All rights reserved.</p>
+        <p style="color: rgba(255,255,255,0.4);">Crafted with ☕ in Surat</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== RESERVE TABLE MODAL ==================== -->
+  <div class="modal-overlay" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+    <div class="modal" style="position: relative;">
+      <button class="modal-close-btn" id="reserveModalClose" aria-label="Close modal">✕</button>
+      <div class="modal-header">
+        <span class="section-label" style="display: block; margin-bottom: 0.25rem;">The Bungalow Cafe</span>
+        <h2 id="reserveModalTitle">Reserve a Table</h2>
+        <p>Fill in the details and we'll confirm your booking shortly.</p>
+      </div>
+      <form class="reserve-form" id="reserveForm" novalidate>
+        <div class="form-group">
+          <label for="res-name">Your Name *</label>
+          <input type="text" id="res-name" name="name" placeholder="John Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="res-phone">Phone Number *</label>
+          <input type="tel" id="res-phone" name="phone" placeholder="+91 9876543210" required />
+        </div>
+        <div class="form-group">
+          <label for="res-date">Date *</label>
+          <input type="date" id="res-date" name="date" required />
+        </div>
+        <div class="form-group">
+          <label for="res-time">Time *</label>
+          <input type="time" id="res-time" name="time" required />
+        </div>
+        <div class="form-group">
+          <label for="res-guests">No. of Guests *</label>
+          <select id="res-guests" name="guests">
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6+">6+ Guests</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="res-seating">Seating Preference</label>
+          <select id="res-seating" name="seating">
+            <option value="indoor">Indoor (AC)</option>
+            <option value="rooftop">Rooftop</option>
+            <option value="any">No Preference</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label for="res-note">Special Requests</label>
+          <textarea id="res-note" name="note" rows="3"
+            placeholder="Any dietary requirements, special occasion, etc."></textarea>
+        </div>
+        <div class="form-group full">
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Confirm
+            Reservation</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Gallery lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+    <button class="lightbox-close" aria-label="Close lightbox">✕</button>
+    <img src="" alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
